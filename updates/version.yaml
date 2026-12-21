@@ -46,3 +46,5 @@
     - "Widen the winter/wn-backend-module constraint to ^1.2.8 to allow installation alongside Winter 1.3"
 "2.2.2":
     - "Fix the Maps API asset failing to load when the AddressFinder form widget is rendered over AJAX"
+"2.2.3":
+    - "Allow composer/installers ^2.4, which fixes the GHSA-cq4x-wmwc-7frq path traversal advisory that makes Composer block the 1.x versions."
